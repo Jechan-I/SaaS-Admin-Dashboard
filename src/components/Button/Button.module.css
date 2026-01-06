@@ -1,0 +1,14 @@
+.btn{
+  padding:8px 12px;
+  border-radius:6px;
+  border:0;
+  cursor:pointer;
+}
+.primary{
+  background:var(--brand);
+  color:var(--white);
+}
+.secondary{
+  background:transparent;
+  border:1px solid var(--border);
+}

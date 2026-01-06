@@ -1,0 +1,22 @@
+.dashboard{padding:8px 0}
+.title{margin:0 0 12px 0}
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr 240px;
+  gap:12px;
+}
+.card{
+  background:var(--white);
+  padding:12px;
+  border-radius:8px;
+  border:1px solid var(--border);
+}
+.cardSmall{
+  background:var(--white);
+  padding:12px;
+  border-radius:8px;
+  border:1px solid var(--border);
+}
+@media(max-width:900px){
+  .grid{grid-template-columns:1fr;}
+}

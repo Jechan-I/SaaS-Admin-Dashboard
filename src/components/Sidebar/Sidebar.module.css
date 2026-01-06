@@ -1,0 +1,21 @@
+.sidebar{
+  width:220px;
+  background:var(--surface-muted);
+  padding:16px;
+  border-right:1px solid var(--border);
+  min-height:calc(100vh - 60px);
+}
+.sidebar ul{
+  list-style:none;
+  padding:0;
+}
+.link{
+  color:var(--text);
+  text-decoration:none;
+  display:block;
+  padding:8px 0;
+}
+.active{
+  font-weight:700;
+  color:var(--brand);
+}

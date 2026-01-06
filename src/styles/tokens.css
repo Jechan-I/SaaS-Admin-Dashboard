@@ -1,0 +1,21 @@
+/* design tokens */
+:root{
+  --brand:#5b6cff;
+  --surface:#ffffff;
+  --surface-muted:#f7f8fb;
+  --border:#e6e9ef;
+  --text:#0f1724;
+  --muted:#6b7280;
+  --white:#ffffff;
+  --radius:8px;
+  --gap:16px;
+}
+
+[data-theme='dark']{
+  --brand:#7c83ff;
+  --surface:#0b1220;
+  --surface-muted:#071021;
+  --border:#112133;
+  --text:#e6eef8;
+  --muted:#94a3b8;
+}
